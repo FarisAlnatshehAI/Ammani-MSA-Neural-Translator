@@ -27,6 +27,13 @@ You can test the working prototype directly via this Hugging Face Space (No inst
 * `04_Amman_to_MSA_Stage2_Training.ipynb`: Stage 2 training for Ammani to MSA.
 * `GUI_App.ipynb`: The dynamic interface code.
 
+## 🚀 Try the Live Demo (Easiest Way)
+You can test the model directly in your browser without any installation, setup, or coding. It runs directly on Hugging Face servers:
+👉 **[Click Here to Open the Live Demo](https://huggingface.co/spaces/FarisAlnatsheh/Ammani-Translator)**
+
+> ⏳ **Importanat Note:** This live demo is hosted on Hugging Face's free tier servers (CPU basic). Because of this hardware limitation, translating a sentence might take a few seconds (around 5-10 seconds). For much faster, real-time performance, please refer to the **Local** or **Kaggle** execution steps below.
+
+
 ## 🛠️ How to Run Locally
 If you wish to run the GUI on your local machine:
 1. Clone this repository.
